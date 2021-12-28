@@ -14,10 +14,10 @@
 - [12.24 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.24-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 - [12.27 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.27-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
-- [12.28 코드리뷰]()
-- [12.29 회코드리뷰의록]()
+- [12.28 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.28-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
+- [12.29 코드리뷰]()
 - [12.30 코드리뷰]()
-- [12.31 회코드리뷰의록]()
+- [12.31 코드리뷰]()
 
 ### **오피스 아워**
 - [12.22 데이터 분석 오피스 아워](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.22-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%95%84%EC%9B%8C)
