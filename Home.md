@@ -8,6 +8,7 @@
 - [12.29 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.29-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [12.30 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.30-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [12.31 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.31-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [01.03 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.03-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### **코드리뷰**
 - [12.21 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.22-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
