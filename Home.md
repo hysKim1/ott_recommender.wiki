@@ -13,6 +13,7 @@
 - [01.05 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.05-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [01.06 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.06-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [01.07 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [01.08 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### **코드리뷰**
 - [12.21 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.22-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
@@ -25,7 +26,7 @@
 - [01.03 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.03-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 - [01.05 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.05-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 - [01.06 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.06-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
-- [01.07 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.07-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
+- [01.08 코드리뷰](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/01.08-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
 
 ### **오피스 아워**
 - [12.22 데이터 분석 오피스 아워](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.22-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%95%84%EC%9B%8C)
