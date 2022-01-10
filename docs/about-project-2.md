@@ -85,4 +85,3 @@
 - 모든 개발자 인원이 리뷰(추천),  MR(Merge Request)승인
 
 **Feature** Branch  기능 개발 수정
-
