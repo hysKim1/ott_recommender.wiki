@@ -1,0 +1,1 @@
+[Stram Hopper 기획안 링크(클릭)](https://docs.google.com/document/d/1VGLTCuF5LHQQzGMKHjebK8cikjYw_1PZYizuozIbvQs/edit)
