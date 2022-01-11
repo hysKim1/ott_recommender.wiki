@@ -17,11 +17,20 @@
 
 ## 2. 커밋 메세지 컨벤션
 
-[position] 카테고리-상세내용 #이슈번호
+[position] type:subject #이슈번호
 
 - position: BE, FE, DS
-- 상세내용: fix, refactor, test, feat
+- type
+  - feat: 새로운 기능 추가
+  - fix: 버그 수정
+  - docs: 문서 수정
+  - style: 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
+  - refactor: 코드 리팩토링
+  - test: 테스트 코드, 리팩토링 테스트 코드 추가
+  - chore: 빌드 업무 수정, 패키지 매니지 수정
+- subject
+  - 50자 이하
+  - 명령어 형태(현재시제)
+e.g. [DS]feat: content based filtering modeling resolves#40
 
-e.g. [DS]feat-content based filtering modeling #40 closed
-
-- 이슈 번호와 closed, fixed를 붙이면 자동으로 클로징 됨
+- 이슈 번호와 resolve,close, fix를 붙이면 자동으로 클로징 됨
