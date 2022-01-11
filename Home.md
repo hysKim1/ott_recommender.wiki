@@ -1,3 +1,9 @@
+## **Docs**
+- [Rules](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/Rules)
+- [About Project ](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/about-project-2)
+- [Offiec Hour](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/office-hour-schedule)
+- [ 기획안 ](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/prj_proposal)
+
 ### **회의록**
 - [12.21 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.21-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [12.22 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/12.22-%ED%9A%8C%EC%9D%98%EB%A1%9D)
