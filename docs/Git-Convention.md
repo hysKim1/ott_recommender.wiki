@@ -1,7 +1,7 @@
 ## 1. 브랜치 명 convention
 
 **branch 명** 
- `{your_position}/{카테고리}`
+ `{your_position}/branch/{issue-number}-{feature-name}`
 
 - position: BE, FE, DS
 - 상세내용: 단계
