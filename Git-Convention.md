@@ -24,4 +24,4 @@
 
 e.g. [DS]feat-content based filtering modeling #40 closed
 
-- 이슈변호와 closed, fixed를 붙이면 자동으로 클로징 됨
+- 이슈 번호와 closed, fixed를 붙이면 자동으로 클로징 됨
