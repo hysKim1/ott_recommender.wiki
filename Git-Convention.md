@@ -1,14 +1,10 @@
 ## 1. 브랜치 명 convention
 
 **branch 명** 
+ `{your_position}/{카테고리}`
 
- `{your_position}-{branch name}`
-
-**position** 
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/310d1568-078a-4ab1-99d7-1b70ead94f44/Untitled.png)
-
-**브랜치 명**
+- position: BE, FE, DS
+- 상세내용: 단계
 
 `master`: 서비스 출시될 수 있는 **배포 가능한 상태의 완성본 **
 - 코치님 리뷰
