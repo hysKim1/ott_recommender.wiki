@@ -6,7 +6,7 @@
 ## **Docs**
 - [About Project ](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/About-Data-Analysis-Web-Project)
 
-#### **Docs**
+#### **Team Readme**
 - [Rules](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/Rules)
 - [Offiec Hour](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/office-hour-schedule)
 - [Git Convention](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/Git-Convention)
