@@ -29,8 +29,8 @@
 <details>
   <summary>3주차 스크럼</summary>
 
-- [01.03 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/01.03-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [01.04 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/01.04-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [01.03 회의록](scrum/01.03-회의록)
+- [01.04 회의록](scrum/01.04-회의록)
 - [01.05 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/01.05-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [01.06 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/01.06-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [01.07 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/01.07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
