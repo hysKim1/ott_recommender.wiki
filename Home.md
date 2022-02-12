@@ -8,6 +8,6 @@
 
 #### **Team Readme**
 - [Rules](docs/Rules)
-- [Offiec Hour](docs/Offiec-Hour)
-- [Git Convention](docs/Git-Convention)
-- [ 기획안 ](docs/기획안)
+- [Offiec Hour](Offiec-Hour)
+- [Git Convention](Git-Convention)
+- [ 기획안 ](기획안)
