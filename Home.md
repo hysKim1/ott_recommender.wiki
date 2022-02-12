@@ -7,7 +7,7 @@
 - [About Project ](About-Data-Analysis-Web-Project)
 
 #### **Team Readme**
-- [Rules](Rules)
-- [Offiec Hour](office-hour-schedule)
-- [Git Convention](Git-Convention)
-- [ 기획안 ](%EA%B8%B0%ED%9A%8D%EC%95%88)
+- [Rules](docs/Rules)
+- [Offiec Hour](docs/office-hour-schedule)
+- [Git Convention](docs/Git-Convention)
+- [ 기획안 ](docs/%EA%B8%B0%ED%9A%8D%EC%95%88)
