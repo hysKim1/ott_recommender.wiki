@@ -1,7 +1,7 @@
 ### [Home](home)
 
 #### **Docs**
-- [About Data Analysis Project ](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/About-Data-Analysis-Web-Project)
+- [About Data Analysis Project ](About-Data-Analysis-Web-Project)
 ##### Team Readme
 - [Rules](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/Rules)
 - [Offiec Hour](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/office-hour-schedule)
