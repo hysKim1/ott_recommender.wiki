@@ -4,7 +4,7 @@
 - [About Data Analysis Project ](About-Data-Analysis-Web-Project)
 ##### Team Readme
 - [Rules](Rules)
-- [Offiec Hour](office-hour-schedule)
+- [Offiec Hour](Offiec-Hour)
 - [Git Convention](Git-Convention)
 - [ 기획안 ](기획안)
 ---
