@@ -3,28 +3,28 @@
 #### **Docs**
 - [About Data Analysis Project ](About-Data-Analysis-Web-Project)
 ##### Team Readme
-- [Rules](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/Rules)
-- [Offiec Hour](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/office-hour-schedule)
-- [Git Convention](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/Git-Convention)
-- [ 기획안 ](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/docs/%EA%B8%B0%ED%9A%8D%EC%95%88)
+- [Rules](Rules)
+- [Offiec Hour](office-hour-schedule)
+- [Git Convention](Git-Convention)
+- [ 기획안 ](기획안)
 ---
 #### **회의록**
 <details>
   <summary>1주차 스크럼</summary>
 
-  - [12.21 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/12.21-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [12.22 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/12.22-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [12.23 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/12.23-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [12.24 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/12.24-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [12.21 회의록](211221)
+  - [12.22 회의록](211222)
+  - [12.23 회의록](211223)
+  - [12.24 회의록](211224)
 </details>
 <details>
   <summary>2주차 스크럼</summary>
 
-- [12.27 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/12.27-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [12.28 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/12.28-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [12.29 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/12.29-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [12.30 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/12.30-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [12.31 회의록](https://kdt-gitlab.elice.io/003-part3-ottservice/team8/stream-hopper/-/wikis/scrum/12.31-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [12.27 회의록](211227)
+- [12.28 회의록](211228)
+- [12.29 회의록](211229)
+- [12.30 회의록](211230)
+- [12.31 회의록](211231)
 </details>
 <details>
   <summary>3주차 스크럼</summary>
